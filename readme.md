@@ -10,7 +10,7 @@ Modelling the grid helps us answer the following questions:
 3. What changes are needed for the sector to improve economic and social benefit for the Indonesian people?
 
 ## Licence
-CC-BY-SA?
+MIT License (Expat License)
 
 ## Changelog
 2026-03-18: initial commit, has toy model with six provinces
